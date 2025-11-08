@@ -1,0 +1,8 @@
+style_edition = "2024"
+
+# Import formatting
+reorder_imports = true
+
+# Additional strict formatting
+max_width = 90
+use_small_heuristics = "Max"

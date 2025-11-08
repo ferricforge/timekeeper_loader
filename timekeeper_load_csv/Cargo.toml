@@ -1,0 +1,31 @@
+[package]
+name = "timekeeper_load_csv"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["sqlite"]
+sqlite = ["timekeeper_dbi/sqlite"]
+mysql = ["timekeeper_dbi/mysql"]
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+csv.workspace = true
+futures.workspace = true
+getopts = "0.2.21"
+rust_decimal.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+time.workspace = true
+timekeeper_dbi = { path = "../timekeeper_dbi" }
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tracing-appender.workspace = true
+ansi_term.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+ctor.workspace = true
+pretty_assertions.workspace = true

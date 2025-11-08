@@ -1,0 +1,10 @@
+-- Create TaskTimes Table
+CREATE TABLE IF NOT EXISTS TaskTimes (
+  TaskTimeId BIGINT NOT NULL AUTO_INCREMENT UNIQUE,
+  TaskId     BINARY(16) NOT NULL,
+  StartTime  DATETIME NOT NULL,
+  EndTime    DATETIME NOT NULL,
+  CONSTRAINT pk_TaskTimes  PRIMARY KEY(TaskTimeId),
+  CONSTRAINT fk_TimesTasks FOREIGN KEY(TaskId)
+    REFERENCES ProjectTasks(TaskId) ON DELETE CASCADE
+);
